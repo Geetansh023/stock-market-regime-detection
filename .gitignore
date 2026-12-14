@@ -1,0 +1,19 @@
+# Cached price data
+data/
+
+# Generated charts and CSV summaries
+outputs/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/
