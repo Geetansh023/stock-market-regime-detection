@@ -1,0 +1,25 @@
+# Pipeline configuration for stock market regime detection.
+# Every value here is read by main.py; any of them can be overridden on the
+# command line (see `python main.py --help`).
+
+# Ticker symbol handed to the downloader. Any Yahoo Finance symbol works.
+ticker: "SPY"
+
+# History window. The downloader asks for [start_date, end_date).
+start_date: "2010-01-01"
+end_date: "2024-12-31"
+
+# Number of hidden regimes to fit. Three is the usual calm / volatile / trending split.
+n_regimes: 3
+
+# Maximum number of Baum-Welch (EM) iterations.
+n_iter: 100
+
+# Seed for the HMM initialisation, so a run can be reproduced.
+random_state: 42
+
+# Directory for charts and CSV summaries.
+output_dir: "outputs"
+
+# Directory for the downloaded price cache.
+data_dir: "data"
